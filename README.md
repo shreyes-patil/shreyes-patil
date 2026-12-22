@@ -1,6 +1,6 @@
 ### Shreyas Patil
 
-Founding mobile engineer at [ConstantLife.AI](https://www.constantlife.ai). I build iOS first, then the web, then whatever else the product needs to ship.
+Founding engineer at [ConstantLife.AI](https://www.constantlife.ai). I take products from `git init` to production, on iPhone and on the web, with live AI in the middle.
 
 ```console
 $ git log --author="shreyas" --oneline
