@@ -17,6 +17,6 @@ c41b9e7 feat(events): live AI personas at 3 museums and 2 schools, talking to re
 
 Most of what I write lives in private repos, which is why the graph is greener than the repo list.
 
-Swift · SwiftUI · LiveKit/WebRTC · Core Image on Metal · Foundation Models · StoreKit · Next.js · TypeScript · Supabase
+Swift · SwiftUI · LiveKit/WebRTC · Core Image on Metal · Foundation Models · StoreKit · Next.js · TypeScript · Supabase · AWS
 
 [shreyaspatil.me](https://shreyaspatil.me) · [LinkedIn](https://www.linkedin.com/in/shreyes-patil)
